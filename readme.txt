@@ -54,7 +54,7 @@ SOURCES AND CREDITS
 - Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the Barrington
   Atlas of the Greek and Roman World (Talbert, ed., 2000).
 - Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World (Meeks,
-  Scheidel, Weiland and Arcenas 2014), CC BY 3.0; route geometry from github.com/emeeks/orbis_v2
+  Scheidel, Weiland and Arcenas 2014), CC BY 3.0, https://purl.stanford.edu/mn425tz9757; route geometry from github.com/emeeks/orbis_v2
   (Elijah Meeks, MIT licence). ORBIS models sailing conditions around AD 200.
 - Zoom viewer: OpenSeadragon (BSD licence).
 
