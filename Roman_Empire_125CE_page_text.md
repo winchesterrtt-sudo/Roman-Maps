@@ -65,6 +65,11 @@ Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
 Roman roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0.
 Settlement locations: Pleiades gazetteer (CC BY 3.0), derived from the Barrington Atlas
 (Talbert, ed., 2000).
+Some settlement locations and identifications in Britannia: Digital Britannia (c) Mike Haken 2026, Roman Roads Research Association (RRRA), CC BY-NC 4.0, https://roadsofromanbritain.org/digital-britannia/ (non-commercial licence).
+Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
+Inscription find-places: GIST v1.1 and LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10139110 and https://zenodo.org/records/10473706, built from EDCS, EDH, PHI and Trismegistos.
+Asia Minor milestones: D.H. French, Roman Roads and Milestones of Asia Minor (British Institute at Ankara, 2012-), used as evidence for province boundaries.
+Itinerary route data cross-checked with OmnesViae (Rene Voorburg), https://omnesviae.org.
 Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
 (Meeks, Scheidel, Weiland and Arcenas 2014, CC BY 3.0, https://purl.stanford.edu/mn425tz9757), modelling conditions around AD 200.
 
