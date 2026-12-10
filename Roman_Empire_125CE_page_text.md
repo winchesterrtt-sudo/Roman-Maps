@@ -1,0 +1,76 @@
+# Text for the Squarespace page https://www.winchesterrtt.com/roman-maps
+
+Counts below are taken from the map data (settlements and legend: 25 Nov 2026 edition; provinces,
+kingdoms, tribes and forts: 13 Nov layers, unchanged since). Update them if the map changes.
+
+
+## SEO settings (page settings → SEO)
+
+**SEO title** (57 characters):
+Roman Empire Map AD 125 – Zoomable High-Resolution Map
+
+**SEO description** (154 characters):
+Explore a detailed, zoomable map of the Roman Empire in AD 125 under Hadrian: 43 provinces, Roman roads, 30 legionary fortresses and over 8,000 settlements.
+
+**URL slug:** keep `/roman-maps` (it's already indexed in your sitemap; changing it breaks existing links).
+
+
+## Page heading (Heading 1)
+
+The Roman Empire in AD 125 – an interactive map
+
+
+## Introduction (paragraph text, above the map)
+
+This large-format map shows the Roman Empire at the height of its power in AD 125, early in the reign of
+the emperor Hadrian, from Britannia and the Atlantic coast of Hispania to Syria, Egypt and the Black Sea.
+Originally drawn as a 1.7 × 1.2 metre print map, it is shown here in full at 300 dpi: zoom in anywhere to
+read every town, road, river and tribe.
+
+
+## Below the map (paragraph text and bullet list)
+
+### What's on the map
+
+From the original backing data of over 8800 individual sites, the 125CE filtered map shows the following:
+
+- **43 Roman provinces** and their boundaries as they stood in AD 125, from Britannia and the Mauretanias
+  to Dacia, Cappadocia, Syria and Aegyptus.
+- **The Roman road network**, the main routes of the empire.
+- **8,678 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
+  924 villages, each marked by type.
+- **168 tribal capitals**, and **over 500 peoples and tribes**, both inside the empire and beyond its
+  frontiers in Germania, Sarmatia and Africa.
+- **All 30 legionary fortresses**, each labelled with the legion stationed there.
+- **Neighbouring kingdoms and peoples**, including the Parthian Empire, Armenia, the Bosporan Kingdom,
+  the Garamantes and Hibernia.
+- **Sea routes** across the Mediterranean, the Black Sea and the Atlantic coast to Britannia, labelled
+  with their ports and typical sailing time in days.
+- **Rivers and seas with their Latin names**, such as Rhenus, Danuvius, Mare Internum and Oceanus
+  Atlanticus, on shaded relief of the land and sea floor.
+
+Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
+
+### How to use the map
+
+Hold Ctrl (⌘ on a Mac) and scroll, pinch on a phone or trackpad, or use the + and − buttons to zoom.
+Drag to move around; the small overview map shows where you are. The corner button opens the map
+full screen.
+
+### Sources
+
+Coastline, rivers and inland water: Ancient World Mapping Center, UNC Chapel Hill, derived from the
+Barrington Atlas of the Greek and Roman World, with OpenStreetMap data (ODbL 1.0).
+Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
+Roman roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0.
+Settlement locations: Pleiades gazetteer (CC BY 3.0), derived from the Barrington Atlas
+(Talbert, ed., 2000).
+Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
+(Meeks, Scheidel, Weiland and Arcenas 2014, CC BY 3.0, https://purl.stanford.edu/mn425tz9757), modelling conditions around AD 200.
+
+
+## Preview image
+
+**File name:** roman-empire-map-ad-125.jpg
+**Alt text:** Map of the Roman Empire in AD 125 under Hadrian, showing its provinces, roads, legionary
+fortresses and the peoples beyond its frontiers, from Britannia to Syria and Egypt.
