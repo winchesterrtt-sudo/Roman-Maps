@@ -67,7 +67,7 @@ Settlement locations: Pleiades gazetteer (CC BY 3.0), derived from the Barringto
 (Talbert, ed., 2000).
 Some settlement locations and identifications in Britannia: Digital Britannia (c) Mike Haken 2026, Roman Roads Research Association (RRRA), CC BY-NC 4.0, https://roadsofromanbritain.org/digital-britannia/ (non-commercial licence).
 Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
-Inscription find-places: GIST v1.1 and LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10139110 and https://zenodo.org/records/10473706, built from EDCS, EDH, PHI and Trismegistos.
+Inscription find-places: LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10473706, built from EDCS and EDH.
 Asia Minor milestones: D.H. French, Roman Roads and Milestones of Asia Minor (British Institute at Ankara, 2012-), used as evidence for province boundaries.
 Itinerary route data cross-checked with OmnesViae (Rene Voorburg), https://omnesviae.org.
 Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
