@@ -10,7 +10,7 @@ kingdoms, tribes and forts: 13 Nov layers, unchanged since). Update them if the 
 Roman Empire Map AD 125 – Zoomable High-Resolution Map
 
 **SEO description** (154 characters):
-Explore a detailed, zoomable map of the Roman Empire in AD 125 under Hadrian: 43 provinces, Roman roads, 30 legionary fortresses and over 8,000 settlements.
+Explore a detailed, zoomable map of the Roman Empire in AD 125 under Hadrian: 43 provinces, Roman roads, 30 legionary fortresses and over 9,000 settlements.
 
 **URL slug:** keep `/roman-maps` (it's already indexed in your sitemap; changing it breaks existing links).
 
@@ -37,9 +37,9 @@ From the original backing data of over 8800 individual sites, the 125CE filtered
 - **43 Roman provinces** and their boundaries as they stood in AD 125, from Britannia and the Mauretanias
   to Dacia, Cappadocia, Syria and Aegyptus.
 - **The Roman road network**, the main routes of the empire.
-- **8,678 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
-  924 villages, each marked by type.
-- **168 tribal capitals**, and **over 500 peoples and tribes**, both inside the empire and beyond its
+- **9,219 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
+  1,058 villages, each marked by type.
+- **170 tribal capitals**, and **over 500 peoples and tribes**, both inside the empire and beyond its
   frontiers in Germania, Sarmatia and Africa.
 - **All 30 legionary fortresses**, each labelled with the legion stationed there.
 - **Neighbouring kingdoms and peoples**, including the Parthian Empire, Armenia, the Bosporan Kingdom,
@@ -69,7 +69,7 @@ Some settlement locations and identifications in Britannia: Digital Britannia (c
 Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
 Inscription find-places: GIST v1.1 and LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10139110 and https://zenodo.org/records/10473706, built from EDCS, EDH, PHI and Trismegistos.
 Asia Minor milestones: D.H. French, Roman Roads and Milestones of Asia Minor (British Institute at Ankara, 2012-), used as evidence for province boundaries.
-Itinerary route data cross-checked with OmnesViae (Rene Voorburg), https://omnesviae.org.
+Road stations of the Peutinger Table: OmnesViae (Rene Voorburg), https://omnesviae.org, MIT licence. Other find-places: EDR and IOSPE (CC BY), Papyri.info (CC BY 3.0), IIP (CC BY-NC 4.0).
 Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
 (Meeks, Scheidel, Weiland and Arcenas 2014, CC BY 3.0, https://purl.stanford.edu/mn425tz9757), modelling conditions around AD 200.
 

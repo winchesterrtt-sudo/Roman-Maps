@@ -10,9 +10,9 @@ From the original backing data of over 8800 individual sites, the 125CE filtered
 - 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias to
   Dacia, Cappadocia, Syria and Aegyptus.
 - The Roman road network, the main routes of the Empire.
-- 8,678 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 924
+- 9,219 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 1,058
   villages, each marked by type.
-- 168 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers
+- 170 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers
   in Germania, Sarmatia and Africa.
 - All 30 legionary fortresses, each labelled with the legion stationed there.
 - Neighbouring kingdoms and peoples, including the Parthian Empire, Armenia, the Bosporan Kingdom, the
@@ -57,7 +57,8 @@ SOURCES AND CREDITS
 - Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
 - Inscription find-places: GIST v1.1 and LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10139110 and https://zenodo.org/records/10473706, built from EDCS, EDH, PHI and Trismegistos.
 - Asia Minor milestones: D.H. French, Roman Roads and Milestones of Asia Minor (British Institute at Ankara, 2012-), used as evidence for province boundaries.
-- Itinerary route data cross-checked with OmnesViae (Rene Voorburg), https://omnesviae.org.
+- Road stations of the Peutinger Table: OmnesViae (Rene Voorburg), https://omnesviae.org, MIT licence.
+- Other find-places: EDR and IOSPE (CC BY), Papyri.info (CC BY 3.0), IIP (CC BY-NC 4.0).
 - Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World (Meeks,
   Scheidel, Weiland and Arcenas 2014), CC BY 3.0, https://purl.stanford.edu/mn425tz9757; route geometry from github.com/emeeks/orbis_v2
   (Elijah Meeks, MIT licence). ORBIS models sailing conditions around AD 200.
