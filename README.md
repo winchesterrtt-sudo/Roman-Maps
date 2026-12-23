@@ -6,14 +6,14 @@ reign of Hadrian. It is shown on https://www.winchesterrtt.com/roman-maps, which
 
 ## What is on the map
 
-From the original backing data of over 8800 individual sites, the 125CE filtered map shows the following:
+From a gazetteer of over 15,000 records, the 125CE filtered map shows the following:
 
 - 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias to
   Dacia, Cappadocia, Syria and Aegyptus.
 - The Roman road network, the main routes of the Empire.
-- 9,219 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 1,058
+- 12,086 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 2,741
   villages, each marked by type.
-- 170 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers in
+- 171 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers in
   Germania, Sarmatia and Africa.
 - All 30 legionary fortresses, each labelled with the legion stationed there.
 - Neighbouring kingdoms and peoples, including the Parthian Empire, Armenia, the Bosporan Kingdom, the
@@ -45,6 +45,7 @@ The print map is 1.7 × 1.2 metres, in a Lambert conformal conic projection (sta
 | `index.html` | The viewer page (OpenSeadragon 4.1.1, loaded from jsDelivr). Add `?embed=1` to the address for the Squarespace iframe: this hides the title bar, and plain scrolling then scrolls the page. |
 | `tiles/map.dzi`, `tiles/map_files/` | Deep Zoom tiles (WebP, 512 px, levels 0–15) of the map at 300 dpi (20,426 × 14,174 px): 1,508 tiles, about 37 MB. |
 | `tiles/info.json` | Size and tile settings written by the tiling script, and the map edition the tiles were made from. |
+| `Page_Blurb.txt` | The text shown on the web page, above and below the map. |
 | `README.md`, `readme.txt` | This description. |
 
 ## Sources and credits

@@ -43,7 +43,7 @@
   #about h2 { margin: 0 0 8px; font-size: 16px; font-weight: normal; color: var(--accent); }
   #about h3 { margin: 14px 0 6px; font-size: 14px; font-weight: normal; color: var(--accent); }
   #about p, #about li { font-size: 13.5px; color: var(--ink); }
-  #about ul { padding-left: 18px; margin: 6px 0; }
+  #about ul, #about ol { padding-left: 20px; margin: 6px 0; }
   #about .small { color: var(--muted); font-size: 12.5px; }
   #about a { color: var(--accent); }
 
@@ -83,14 +83,16 @@
      legionary fortresses, the bases of the imperial fleets, and the peoples and kingdoms beyond the frontiers. The full print
      edition is 68 × 47 inches; this viewer shows it at 300 dpi, so every label can be read. Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.</p>
 
-  <h3>Using the viewer</h3>
-  <ul>
-    <li id="zoomHelp">Scroll the mouse wheel, pinch, or use the + and − buttons to zoom.</li>
-    <li>Drag to move around. The small overview map shows where you are.</li>
-    <li>The house button resets the view; the corner button goes fullscreen.</li>
-  </ul>
+  <h3>How to use this page</h3>
+  <ol>
+    <li id="zoomHelp">Scroll the mouse wheel, pinch, double-click, or use the + and − buttons to zoom.</li>
+    <li>Drag to move around. The small overview map in the bottom-right corner shows where you are.</li>
+    <li>The house button goes back to the whole map; the corner button opens it full screen.</li>
+    <li>“About &amp; credits” opens and closes this panel; the Esc key also closes it.</li>
+  </ol>
 
   <h3>Data sources</h3>
+  <p>Compiled from ancient writers and modern reference works.</p>
   <ul>
     <li><b>AWMC</b> (Ancient World Mapping Center, UNC Chapel Hill), from the Barrington Atlas,
         with OpenStreetMap data (ODbL 1.0).</li>
@@ -123,7 +125,7 @@
 </script>
 <script src="https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/openseadragon.min.js"></script>
 <script>
-  // Image size and tile layout written by scripts\web_tiles.py (see tiles/info.json).
+  // Image size and tile layout (see tiles/info.json).
   var MAP = { width: 20426, height: 14174, tileSize: 512, format: "webp" };
 
   var viewer = OpenSeadragon({

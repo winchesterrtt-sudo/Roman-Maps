@@ -1,0 +1,70 @@
+ROMAN EMPIRE MAP - FULL PAGE TEXT
+Text for https://www.winchesterrtt.com/roman-maps
+Paste the part above the map into a Text block above the Code block, and the rest into a Text block
+below it. Lines in CAPITALS are headings: use Heading 2 (or Heading 3) in Squarespace.
+Counts are from the map legend (edition of 22 December 2026).
+
+=====================================================================================================
+ABOVE THE MAP
+=====================================================================================================
+
+THE ROMAN EMPIRE IN AD 125 - AN INTERACTIVE MAP
+
+This large-format map shows the Roman Empire at the height of its power in AD 125, early in the reign of
+the emperor Hadrian, from Britannia and the Atlantic coast of Hispania to Syria, Egypt and the Black Sea.
+Originally drawn as a 1.7 x 1.2 metre print map, it is shown here in full at 300 dpi: zoom in anywhere to
+read every town, road, river and tribe.
+
+=====================================================================================================
+BELOW THE MAP
+=====================================================================================================
+
+HOW TO USE THIS PAGE
+
+1. Zoom: hold Ctrl (Cmd on a Mac) and scroll, pinch on a phone or trackpad, double-click, or use the + and -
+   buttons.
+2. Move around: drag the map. The small overview map in the bottom-right corner shows where you are.
+3. The house button goes back to the whole map, and the corner button opens it full screen.
+4. "About & credits" on the map opens a short summary and the list of sources; Esc closes it.
+5. Scrolling without Ctrl moves down this page and does not zoom the map.
+
+WHAT'S ON THE MAP
+
+From a gazetteer of over 15,000 records, the 125CE filtered map shows the following:
+
+- 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias
+  to Dacia, Cappadocia, Syria and Aegyptus.
+- The Roman road network, the main routes of the empire.
+- 12,086 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to
+  2,741 villages, each marked by type.
+- 171 tribal capitals, and over 500 peoples and tribes, both inside the empire and beyond its
+  frontiers in Germania, Sarmatia and Africa.
+- All 30 legionary fortresses, each labelled with the legion stationed there.
+- Bases of the imperial fleets, from Misenum and Ravenna to Britannia, the Rhine and the Danube, each marked
+  by a galley and the name of the fleet, with smaller fleet stations shown as small galleys.
+- Neighbouring kingdoms and peoples, including the Parthian Empire, Armenia, the Bosporan Kingdom,
+  the Garamantes and Hibernia.
+- Sea routes across the Mediterranean, the Black Sea and the Atlantic coast to Britannia, labelled
+  with their ports and typical sailing time in days.
+- Rivers and seas with their Latin names, such as Rhenus, Danuvius, Mare Internum and Oceanus
+  Atlanticus, on shaded relief of the land and sea floor.
+
+Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
+
+SOURCES
+
+Compiled from ancient writers and modern reference works.
+
+Coastline, rivers and inland water: Ancient World Mapping Center, UNC Chapel Hill, derived from the
+Barrington Atlas of the Greek and Roman World, with OpenStreetMap data (ODbL 1.0).
+Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
+Roman roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0.
+Settlement locations: Pleiades gazetteer (CC BY 3.0), derived from the Barrington Atlas
+(Talbert, ed., 2000).
+Some settlement locations and identifications in Britannia: Digital Britannia (c) Mike Haken 2026, Roman Roads Research Association (RRRA), CC BY-NC 4.0, https://roadsofromanbritain.org/digital-britannia/ (non-commercial licence).
+Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
+Inscription find-places: GIST v1.1 and LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10139110 and https://zenodo.org/records/10473706, built from EDCS, EDH, PHI and Trismegistos.
+Asia Minor milestones: D.H. French, Roman Roads and Milestones of Asia Minor (British Institute at Ankara, 2012-), used as evidence for province boundaries.
+Road stations of the Peutinger Table: OmnesViae (Rene Voorburg), https://omnesviae.org, MIT licence. Other find-places: EDR and IOSPE (CC BY), Papyri.info (CC BY 3.0), IIP (CC BY-NC 4.0).
+Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
+(Meeks, Scheidel, Weiland and Arcenas 2014, CC BY 3.0, https://purl.stanford.edu/mn425tz9757), modelling conditions around AD 200.
