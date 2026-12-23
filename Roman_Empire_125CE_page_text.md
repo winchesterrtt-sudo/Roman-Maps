@@ -1,7 +1,6 @@
 # Text for the Squarespace page https://www.winchesterrtt.com/roman-maps
 
-Counts below are taken from the map data (settlements and legend: 25 Nov 2026 edition; provinces,
-kingdoms, tribes and forts: 13 Nov layers, unchanged since). Update them if the map changes.
+Counts below are taken from the map legend and layers of the 23/12/2026 edition. Update them if the map changes.
 
 
 ## SEO settings (page settings → SEO)
@@ -9,8 +8,8 @@ kingdoms, tribes and forts: 13 Nov layers, unchanged since). Update them if the 
 **SEO title** (57 characters):
 Roman Empire Map AD 125 – Zoomable High-Resolution Map
 
-**SEO description** (154 characters):
-Explore a detailed, zoomable map of the Roman Empire in AD 125 under Hadrian: 43 provinces, Roman roads, 30 legionary fortresses and over 9,000 settlements.
+**SEO description** (157 characters):
+Explore a detailed, zoomable map of the Roman Empire in AD 125 under Hadrian: 43 provinces, Roman roads, 30 legionary fortresses and over 12,000 settlements.
 
 **URL slug:** keep `/roman-maps` (it's already indexed in your sitemap; changing it breaks existing links).
 
@@ -32,16 +31,18 @@ read every town, road, river and tribe.
 
 ### What's on the map
 
-From the original backing data of over 8800 individual sites, the 125CE filtered map shows the following:
+From a gazetteer of over 16,000 records, the 125CE filtered map shows the following:
 
 - **43 Roman provinces** and their boundaries as they stood in AD 125, from Britannia and the Mauretanias
   to Dacia, Cappadocia, Syria and Aegyptus.
 - **The Roman road network**, the main routes of the empire.
-- **9,219 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
-  1,058 villages, each marked by type.
-- **170 tribal capitals**, and **over 500 peoples and tribes**, both inside the empire and beyond its
+- **12,141 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
+  2,791 villages, each marked by type.
+- **171 tribal capitals**, and **over 500 peoples and tribes**, both inside the empire and beyond its
   frontiers in Germania, Sarmatia and Africa.
 - **All 30 legionary fortresses**, each labelled with the legion stationed there.
+- **Bases of the imperial fleets**, from Misenum and Ravenna to Britannia, the Rhine and the Danube, each marked
+  by a galley and the name of the fleet, with smaller fleet stations shown as small galleys.
 - **Neighbouring kingdoms and peoples**, including the Parthian Empire, Armenia, the Bosporan Kingdom,
   the Garamantes and Hibernia.
 - **Sea routes** across the Mediterranean, the Black Sea and the Atlantic coast to Britannia, labelled
@@ -51,13 +52,18 @@ From the original backing data of over 8800 individual sites, the 125CE filtered
 
 Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
 
-### How to use the map
+### How to use this page
 
-Hold Ctrl (⌘ on a Mac) and scroll, pinch on a phone or trackpad, or use the + and − buttons to zoom.
-Drag to move around; the small overview map shows where you are. The corner button opens the map
-full screen.
+1. Zoom: hold Ctrl (⌘ on a Mac) and scroll, pinch on a phone or trackpad, double-click, or use the + and −
+   buttons.
+2. Move around: drag the map. The small overview map in the bottom-right corner shows where you are.
+3. The house button goes back to the whole map, and the corner button opens it full screen.
+4. "About & credits" on the map opens a short summary and the list of sources; Esc closes it.
+5. Scrolling without Ctrl moves down this page and does not zoom the map.
 
 ### Sources
+
+Compiled from ancient writers and modern reference works.
 
 Coastline, rivers and inland water: Ancient World Mapping Center, UNC Chapel Hill, derived from the
 Barrington Atlas of the Greek and Roman World, with OpenStreetMap data (ODbL 1.0).

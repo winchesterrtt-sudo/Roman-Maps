@@ -6,12 +6,12 @@ reign of Hadrian. It is shown on https://www.winchesterrtt.com/roman-maps, which
 
 ## What is on the map
 
-From a gazetteer of over 15,000 records, the 125CE filtered map shows the following:
+From a gazetteer of over 16,000 records, the 125CE filtered map shows the following:
 
 - 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias to
   Dacia, Cappadocia, Syria and Aegyptus.
 - The Roman road network, the main routes of the Empire.
-- 12,086 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 2,741
+- 12,141 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 2,791
   villages, each marked by type.
 - 171 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers in
   Germania, Sarmatia and Africa.
