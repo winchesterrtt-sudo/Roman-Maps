@@ -1,6 +1,6 @@
 # Text for the Squarespace page https://www.winchesterrtt.com/roman-maps
 
-Counts below are taken from the map legend and layers of the 23/12/2026 edition. Update them if the map changes.
+Counts below are taken from the map legend and layers of the 25/12/2026 edition. Update them if the map changes.
 
 
 ## SEO settings (page settings → SEO)
@@ -36,8 +36,8 @@ From a gazetteer of over 16,000 records, the 125CE filtered map shows the follow
 - **43 Roman provinces** and their boundaries as they stood in AD 125, from Britannia and the Mauretanias
   to Dacia, Cappadocia, Syria and Aegyptus.
 - **The Roman road network**, the main routes of the empire.
-- **12,141 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
-  2,791 villages, each marked by type.
+- **12,563 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
+  3,005 villages, each marked by type.
 - **171 tribal capitals**, and **over 500 peoples and tribes**, both inside the empire and beyond its
   frontiers in Germania, Sarmatia and Africa.
 - **All 30 legionary fortresses**, each labelled with the legion stationed there.
@@ -71,6 +71,7 @@ Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
 Roman roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0.
 Settlement locations: Pleiades gazetteer (CC BY 3.0), derived from the Barrington Atlas
 (Talbert, ed., 2000).
+Other settlement locations: GeoNames (geonames.org), CC BY 4.0; OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0; Wikidata, CC0; ToposText (topostext.org); Vici.org, CC BY-SA 3.0; Tabula Imperii Byzantini 13 (Belke 2020), CC BY 4.0; archaeological atlases of Tunisia (1893-1913) and Algeria (Gsell 1911).
 Some settlement locations and identifications in Britannia: Digital Britannia (c) Mike Haken 2026, Roman Roads Research Association (RRRA), CC BY-NC 4.0, https://roadsofromanbritain.org/digital-britannia/ (non-commercial licence).
 Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
 Inscription find-places: GIST v1.1 and LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10139110 and https://zenodo.org/records/10473706, built from EDCS, EDH, PHI and Trismegistos.

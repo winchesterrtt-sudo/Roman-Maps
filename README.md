@@ -11,7 +11,7 @@ From a gazetteer of over 16,000 records, the 125CE filtered map shows the follow
 - 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias to
   Dacia, Cappadocia, Syria and Aegyptus.
 - The Roman road network, the main routes of the Empire.
-- 12,141 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 2,791
+- 12,563 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 3,005
   villages, each marked by type.
 - 171 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers in
   Germania, Sarmatia and Africa.
@@ -59,6 +59,7 @@ The print map is 1.7 × 1.2 metres, in a Lambert conformal conic projection (sta
   simplified and clipped to the map extent.
 - Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the Barrington
   Atlas of the Greek and Roman World (Talbert, ed., 2000).
+- Other settlement locations: GeoNames (geonames.org), CC BY 4.0; OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0; Wikidata, CC0; ToposText (topostext.org); Vici.org, CC BY-SA 3.0; Tabula Imperii Byzantini 13 (Belke 2020), CC BY 4.0; archaeological atlases of Tunisia (1893-1913) and Algeria (Gsell 1911).
 - Some settlement locations and identifications in Britannia: Digital Britannia (c) Mike Haken 2026, Roman Roads Research Association (RRRA), CC BY-NC 4.0, https://roadsofromanbritain.org/digital-britannia/ (non-commercial licence).
 - Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
 - Inscription find-places: GIST v1.1 and LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10139110 and https://zenodo.org/records/10473706, built from EDCS, EDH, PHI and Trismegistos.
