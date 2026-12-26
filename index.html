@@ -80,8 +80,7 @@
 <aside id="about" hidden>
   <h2>About this map</h2>
   <p>The Roman Empire at its height in AD 125: provinces, main and minor roads, settlements,
-     legionary fortresses, the bases of the imperial fleets, and the peoples and kingdoms beyond the frontiers. The full print
-     edition is 68 × 47 inches; this viewer shows it at 300 dpi, so every label can be read. Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.</p>
+     legionary fortresses, the bases of the imperial fleets, and the peoples and kingdoms beyond the frontiers. This edition is drawn for the screen: settlement symbols and names are half the size of those on the printed map, so nearly a thousand more places could be named. Zoom right in to read them. Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.</p>
 
   <h3>How to use this page</h3>
   <ol>
@@ -97,10 +96,10 @@
     <li><b>AWMC</b> (Ancient World Mapping Center, UNC Chapel Hill), from the Barrington Atlas,
         with OpenStreetMap data (ODbL 1.0).</li>
     <li><b>GEBCO 2026 Grid</b> (GEBCO Compilation Group).</li>
-    <li><b>Itiner-e</b> (de Soto, Pazout, Brughmans et al. 2025, CC BY 4.0).</li>
+    <li><b>Itiner-e</b> (de Soto, Pazout, Brughmans et al. 2025, CC BY 4.0; Cirta to Rusicade after Gsell 1911).</li>
     <li><b>Pleiades gazetteer</b> (CC BY 3.0), from the Barrington Atlas of the Greek and Roman
         World (Talbert, ed., 2000).</li>
-    <li><b>Other settlement locations</b>: GeoNames (geonames.org), CC BY 4.0; OpenStreetMap, © OpenStreetMap contributors, ODbL 1.0; Wikidata, CC0; ToposText (topostext.org); Vici.org, CC BY-SA 3.0; Tabula Imperii Byzantini 13 (Belke 2020), CC BY 4.0; archaeological atlases of Tunisia (1893-1913) and Algeria (Gsell 1911).</li>
+    <li><b>Other settlement locations</b>: GeoNames (geonames.org), CC BY 4.0; OpenStreetMap, © OpenStreetMap contributors, ODbL 1.0; Wikidata, CC0; ToposText (topostext.org); Vici.org, CC BY-SA 3.0; Wikipedia, CC BY-SA 4.0; Tabula Imperii Byzantini 13 (Belke 2020), CC BY 4.0; Geoportale Nazionale per l'Archeologia, Ministero della Cultura (Italy), CC BY 4.0; archaeological atlases of Tunisia (1893-1913) and Algeria (Gsell 1911).</li>
     <li><b>Digital Britannia</b> © Mike Haken 2026, Roman Roads Research Association (RRRA),
         <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>,
         <a href="https://roadsofromanbritain.org/digital-britannia/" target="_blank" rel="noopener">roadsofromanbritain.org</a>:
@@ -127,7 +126,7 @@
 <script src="https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/openseadragon.min.js"></script>
 <script>
   // Image size and tile layout (see tiles/info.json).
-  var MAP = { width: 20426, height: 14174, tileSize: 512, format: "webp" };
+  var MAP = { width: 40851, height: 28347, tileSize: 512, format: "webp" };
 
   var viewer = OpenSeadragon({
     id: "viewer",
@@ -145,7 +144,7 @@
     showNavigator: true,
     navigatorPosition: "BOTTOM_RIGHT",
     navigatorSizeRatio: 0.16,
-    maxZoomPixelRatio: 2,        // allow zooming to 2x the 300 dpi detail
+    maxZoomPixelRatio: 2,        // allow zooming to 2x the detail of the deepest tiles (600 dpi)
     visibilityRatio: 0.6,
     constrainDuringPan: true,
     animationTime: 0.6,

@@ -9,8 +9,8 @@ WHAT IS ON THE MAP
 From a gazetteer of over 16,000 records, the 125CE filtered map shows the following:
 - 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias to
   Dacia, Cappadocia, Syria and Aegyptus.
-- The Roman road network, the main routes of the Empire.
-- 12,563 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 3,005
+- The Roman road network, the main routes of the Empire and the roads of the Antonine Itinerary and the Peutinger map.
+- 12,907 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 3,106
   villages, each marked by type.
 - 171 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers
   in Germania, Sarmatia and Africa.
@@ -23,7 +23,8 @@ From a gazetteer of over 16,000 records, the 125CE filtered map shows the follow
 - Rivers and seas with their Latin names, such as Rhenus, Danuvius, Mare Internum and Oceanus
   Atlanticus, on shaded relief of the land and sea floor.
 Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
-The print map is 1.7 x 1.2 metres, in a Lambert conformal conic projection (standard parallels 30N and
+This edition is drawn for the screen: settlement symbols and names are half the size of those on the
+printed map, so nearly a thousand more places are named. The sheet is 1.7 x 1.2 metres, in a Lambert conformal conic projection (standard parallels 30N and
 50N).
 
 USING THE VIEWER
@@ -37,8 +38,8 @@ USING THE VIEWER
 FILES
 - index.html: the viewer page (OpenSeadragon 4.1.1, loaded from jsDelivr). Add ?embed=1 to the address
   for the Squarespace iframe: this hides the title bar, and plain scrolling then scrolls the page.
-- tiles\map.dzi and tiles\map_files\: Deep Zoom tiles (WebP, 512 px, levels 0-15) of the map at 300 dpi
-  (20,426 x 14,174 px): 1,508 tiles, about 37 MB.
+- tiles\map.dzi and tiles\map_files\: Deep Zoom tiles (WebP, 512 px, levels 0-16) of the map at 600 dpi
+  (40,851 x 28,347 px): 5,988 tiles, about 123 MB.
 - tiles\info.json: size and tile settings written by the tiling script, and the map edition the tiles
   were made from.
 - Page_Blurb.txt: the text shown on the web page, above and below the map.
@@ -50,11 +51,11 @@ SOURCES AND CREDITS
   with AWMC modifications to OpenStreetMap data (c) OpenStreetMap contributors, licensed under the Open
   Database License (ODbL) 1.0.
 - Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
-- Roman roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0, https://itiner-e.org;
+- Roman roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0, https://itiner-e.org; Cirta to Rusicade after Gsell 1911;
   simplified and clipped to the map extent.
 - Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the Barrington
   Atlas of the Greek and Roman World (Talbert, ed., 2000).
-- Other settlement locations: GeoNames (geonames.org), CC BY 4.0; OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0; Wikidata, CC0; ToposText (topostext.org); Vici.org, CC BY-SA 3.0; Tabula Imperii Byzantini 13 (Belke 2020), CC BY 4.0; archaeological atlases of Tunisia (1893-1913) and Algeria (Gsell 1911).
+- Other settlement locations: GeoNames (geonames.org), CC BY 4.0; OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0; Wikidata, CC0; ToposText (topostext.org); Vici.org, CC BY-SA 3.0; Wikipedia, CC BY-SA 4.0; Tabula Imperii Byzantini 13 (Belke 2020), CC BY 4.0; Geoportale Nazionale per l'Archeologia, Ministero della Cultura (Italy), CC BY 4.0; archaeological atlases of Tunisia (1893-1913) and Algeria (Gsell 1911).
 - Some settlement locations and identifications in Britannia: Digital Britannia (c) Mike Haken 2026, Roman Roads Research Association (RRRA), CC BY-NC 4.0, https://roadsofromanbritain.org/digital-britannia/ (non-commercial licence).
 - Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
 - Inscription find-places: GIST v1.1 and LIST v1.2 (Kase, Hermankova, Sobotkova, SDAM, Aarhus University), CC BY 4.0, https://zenodo.org/records/10139110 and https://zenodo.org/records/10473706, built from EDCS, EDH, PHI and Trismegistos.

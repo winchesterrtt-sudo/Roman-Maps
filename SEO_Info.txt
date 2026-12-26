@@ -1,5 +1,5 @@
 SEO_Info.txt - The Roman Empire, AD 125 zoomable map (index.html)
-Last_Updated: 25/12/2026 11:24
+Last_Updated: 26/12/2026 22:18
 
 Page title: The Roman Empire, AD 125 - zoomable map
 Squarespace SEO title (57 characters): Roman Empire Map AD 125 – Zoomable High-Resolution Map
@@ -12,4 +12,4 @@ Keywords: Roman Empire map, map of the Roman Empire, Roman Empire AD 125, Roman 
 
 Social sharing text: The Roman Empire at its height, AD 125 under Hadrian, on one zoomable map: 43 provinces, the road network, over 12,000 settlements, all 30 legionary fortresses, over 500 peoples and tribes and the sea routes. Zoom in to read every label.
 
-Note: counts (43 provinces, 12,563 settlements, 30 fortresses, 171 tribal capitals) are from the 25/12/2026 edition; update them if the map changes.
+Note: counts (43 provinces, 12,907 settlements, 30 fortresses, 171 tribal capitals) are from the 26/12/2026 edition; update them if the map changes.
