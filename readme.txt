@@ -10,7 +10,7 @@ From a gazetteer of over 16,000 records, the 125CE filtered map shows the follow
 - 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias to
   Dacia, Cappadocia, Syria and Aegyptus.
 - The Roman road network, the main routes of the Empire and the roads of the Antonine Itinerary and the Peutinger map.
-- 12,913 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 3,111
+- 12,911 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 3,111
   villages, each marked by type.
 - 171 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers
   in Germania, Sarmatia and Africa.
@@ -19,7 +19,7 @@ From a gazetteer of over 16,000 records, the 125CE filtered map shows the follow
   Garamantes and Hibernia.
 - Sea routes across the Mediterranean, the Black Sea and the Atlantic coast to Britannia, labelled with
   their ports and typical sailing time in days.
-- Bases of the imperial fleets (Classis Misenensis, Ravennas, Alexandrina, Syriaca, Pontica, Britannica, Germanica, Pannonica and Moesica), each marked by a galley icon and labelled with the fleet name, with smaller fleet stations (Ostia, Centumcellae, Dubris, Portus Lemanis) shown as small unlabelled galley icons.
+- Bases of the imperial fleets (Classis Misenensis, Ravennas, Alexandrina, Syriaca, Pontica, Britannica, Germanica, Pannonica and Moesica), each marked by a galley icon and labelled with the fleet name, with thirty-five smaller fleet stations (among them Ostia, Centumcellae, Dubris, Portus Lemanis, the iron works of the British fleet in the Weald, the Rhine mouth, the lower Danube, Piraeus and Salonae) shown as small unlabelled galley icons.
 - Rivers and seas with their Latin names, such as Rhenus, Danuvius, Mare Internum and Oceanus
   Atlanticus, on shaded relief of the land and sea floor.
 Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
@@ -39,7 +39,7 @@ FILES
 - index.html: the viewer page (OpenSeadragon 4.1.1, loaded from jsDelivr). Add ?embed=1 to the address
   for the Squarespace iframe: this hides the title bar, and plain scrolling then scrolls the page.
 - tiles\map.dzi and tiles\map_files\: Deep Zoom tiles (WebP, 512 px, levels 0-16) of the map at 600 dpi
-  (40,851 x 28,347 px): 5,988 tiles, about 143 MB.
+  (40,851 x 28,347 px): 5,988 tiles, about 142 MB.
 - tiles\info.json: size and tile settings written by the tiling script, and the map edition the tiles
   were made from.
 - Page_Blurb.txt: the text shown on the web page, above and below the map.

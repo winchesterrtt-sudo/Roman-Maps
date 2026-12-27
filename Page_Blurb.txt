@@ -36,7 +36,7 @@ From a gazetteer of over 16,000 records, the 125CE filtered map shows the follow
 - 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias
   to Dacia, Cappadocia, Syria and Aegyptus.
 - The Roman road network, the main routes of the empire and the roads of the Antonine Itinerary and the Peutinger map.
-- 12,913 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to
+- 12,911 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to
   3,111 villages, each marked by type.
 - 171 tribal capitals, and over 500 peoples and tribes, both inside the empire and beyond its
   frontiers in Germania, Sarmatia and Africa.
