@@ -1,6 +1,6 @@
 # Text for the Squarespace page https://www.winchesterrtt.com/roman-maps
 
-Counts below are taken from the map legend and layers of the 26/12/2026 edition. Update them if the map changes.
+Counts below are taken from the map legend and layers of the 27/12/2026 edition. Update them if the map changes.
 
 
 ## SEO settings (page settings → SEO)
@@ -37,8 +37,8 @@ From a gazetteer of over 16,000 records, the 125CE filtered map shows the follow
 - **43 Roman provinces** and their boundaries as they stood in AD 125, from Britannia and the Mauretanias
   to Dacia, Cappadocia, Syria and Aegyptus.
 - **The Roman road network**, the main routes of the empire and the roads of the Antonine Itinerary and the Peutinger map.
-- **12,907 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
-  3,106 villages, each marked by type.
+- **12,913 settlements**, from Roma itself through provincial capitals, towns, mansiones and forts to
+  3,111 villages, each marked by type.
 - **171 tribal capitals**, and **over 500 peoples and tribes**, both inside the empire and beyond its
   frontiers in Germania, Sarmatia and Africa.
 - **All 30 legionary fortresses**, each labelled with the legion stationed there.
@@ -68,7 +68,8 @@ Compiled from ancient writers and modern reference works.
 
 Coastline, rivers and inland water: Ancient World Mapping Center, UNC Chapel Hill, derived from the
 Barrington Atlas of the Greek and Roman World, with OpenStreetMap data (ODbL 1.0).
-Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
+Relief: produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-90.
+Sea depths: GEBCO 2026 Grid, GEBCO Compilation Group.
 Roman roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0; Cirta to Rusicade after Gsell 1911.
 Settlement locations: Pleiades gazetteer (CC BY 3.0), derived from the Barrington Atlas
 (Talbert, ed., 2000).

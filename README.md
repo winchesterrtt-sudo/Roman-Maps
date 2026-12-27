@@ -11,7 +11,7 @@ From a gazetteer of over 16,000 records, the 125CE filtered map shows the follow
 - 43 Roman provinces and their boundaries as they stood in AD 125, from Britannia and the Mauretanias to
   Dacia, Cappadocia, Syria and Aegyptus.
 - The Roman road network, the main routes of the Empire and the roads of the Antonine Itinerary and the Peutinger map.
-- 12,907 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 3,106
+- 12,913 settlements, from Roma itself through provincial capitals, towns, mansiones and forts to 3,111
   villages, each marked by type.
 - 171 tribal capitals, and over 500 peoples and tribes, both inside the Empire and beyond its frontiers in
   Germania, Sarmatia and Africa.
@@ -44,7 +44,7 @@ printed map, so nearly a thousand more places are named. The sheet is 1.7 × 1.2
 | File | What it is |
 |---|---|
 | `index.html` | The viewer page (OpenSeadragon 4.1.1, loaded from jsDelivr). Add `?embed=1` to the address for the Squarespace iframe: this hides the title bar, and plain scrolling then scrolls the page. |
-| `tiles/map.dzi`, `tiles/map_files/` | Deep Zoom tiles (WebP, 512 px, levels 0–16) of the map at 600 dpi (40,851 × 28,347 px): 5,988 tiles, about 123 MB. |
+| `tiles/map.dzi`, `tiles/map_files/` | Deep Zoom tiles (WebP, 512 px, levels 0–16) of the map at 600 dpi (40,851 × 28,347 px): 5,988 tiles, about 143 MB. |
 | `tiles/info.json` | Size and tile settings written by the tiling script, and the map edition the tiles were made from. |
 | `Page_Blurb.txt` | The text shown on the web page, above and below the map. |
 | `README.md`, `readme.txt` | This description. |
@@ -55,7 +55,8 @@ printed map, so nearly a thousand more places are named. The sheet is 1.7 × 1.2
   Hill (github.com/AWMC/geodata), derived from the Barrington Atlas of the Greek and Roman World, with AWMC
   modifications to OpenStreetMap data © OpenStreetMap contributors, licensed under the Open Database
   License (ODbL) 1.0.
-- Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
+- Relief: produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-90.
+- Sea depths: GEBCO 2026 Grid, GEBCO Compilation Group.
 - Roman roads: Itiner-e (de Soto, Pažout, Brughmans et al. 2025), CC BY 4.0, https://itiner-e.org; Cirta to Rusicade after Gsell 1911;
   simplified and clipped to the map extent.
 - Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the Barrington
